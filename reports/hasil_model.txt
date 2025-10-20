@@ -1,0 +1,10 @@
+Model: RandomForestClassifier
+Accuracy: 0.87
+Precision: 0.85
+Recall: 0.84
+F1-Score: 0.84
+
+Top 3 Important Features:
+1. deposit_type
+2. market_segment
+3. country
